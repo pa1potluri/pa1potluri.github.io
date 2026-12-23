@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pa1potluri.github.io/sitemap.xml
